@@ -11,15 +11,6 @@ This project focuses on analyzing overall sales across different regions and eva
 - SQL
 - Microsoft Excel
 
- ## Data Scope and Definitions
-
-- **Date Range:** January 2024 to December 2025.
-- **Currency:** Indian Rupees (INR).
-- **Regions Covered:** North, South, East, West, Central, and Northeast.
-- **Realized Sales:** Gross item sales after deducting order-level discounts.
-- **Product and Category Analysis:** Order-level discounts are allocated proportionally based on gross sales to analyze realized sales by product and category.
-- **Regional Classification:** Regions represent the business regions recorded in the dataset, rather than necessarily indicating the geographical location of customers.
-
 ## Analysis
 
 The project covers the following areas of regional business analysis:
@@ -47,17 +38,12 @@ I then used Excel features to calculate and compare regional performance metrics
 
 ## Project Files
 
-- `02_01_database_setup.sql` - Database and table creation with sample data.
-- `02_02_analysis_queries.sql` - Contains 25 SQL queries used for data exploration and regional business analysis.
-- `Regional_Business_Performance_Analysis.xlsm` - Excel workbook containing the final analytical dataset, regional analysis, and VBA automation.
-- `Conclusion & Recommendations.txt` - Contains the overall conclusions and recommendations based on the analysis.
-- `Region Central.txt` - Contains the detailed analysis of the Central region.
-- `Region East.txt` - Contains the detailed analysis of the East region.
-- `Region North.txt` - Contains the detailed analysis of the North region.
-- `Region Northeast.txt` - Contains the detailed analysis of the Northeast region.
-- `Region South.txt` - Contains the detailed analysis of the South region.
-- `Region West.txt` - Contains the detailed analysis of the West region.
-- `README.md` - Provides the project overview, tools used, analysis areas, key insights, and concepts applied.
+- `SQL/Regional_Business_Database_Setup.sql` - Database and table creation with sample data.
+- `SQL/Regional_Business_Analysis_Queries.sql` - SQL queries used for data exploration and regional business analysis.
+- `EXCEL/Regional_Business_Performance_Analysis.xlsm` - Excel workbook containing the final analytical dataset, regional analysis, and VBA automation.
+- `Regional_Analysis_Insights/` - Folder containing individual regional analysis documents and the conclusion and recommendations.
+- `README.md` - Project overview, tools, analysis areas, and concepts used.
+
 ## Key Insights
 
 - The South region performed better than the other regions across most of the major business metrics.
@@ -81,7 +67,8 @@ I then used Excel features to calculate and compare regional performance metrics
 - Window functions
 - Date-based analysis
 - Percentage calculations
-- Identifying top-performing products and categories
+- Ranking and top-performing analysis
+
 ## Excel Concepts Used
 
 - Power Query for data preparation and transformation
