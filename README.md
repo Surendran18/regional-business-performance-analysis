@@ -38,12 +38,13 @@ I then used Excel features to calculate and compare regional performance metrics
 
 ## Project Files
 
-- `SQL/Regional_Business_Database_Setup.sql` - Database and table creation with sample data.
-- `SQL/Regional_Business_Analysis_Queries.sql` - SQL queries used for data exploration and regional business analysis.
-- `EXCEL/Regional_Business_Performance_Analysis.xlsm` - Excel workbook containing the final analytical dataset, regional analysis, and VBA automation.
-- `Regional_Analysis_Insights/` - Folder containing individual regional analysis documents and the conclusion and recommendations.
+- `Regional_Business_Database_Setup.sql` - Database and table creation with sample data.
+- `Regional_Business_Analysis_Queries.sql` - SQL queries used for data exploration and regional business analysis.
+- `Regional_Business_Performance_Analysis.xlsm` - Excel workbook containing the final analytical dataset, regional analysis, and VBA automation.
+- `Regional_Analysis_Insights/` - Folder containing six individual regional analysis documents.
+- `Regional_Insights_and_Recommendations.txt` - Key findings, insights, and recommendations based on the analysis.
 - `README.md` - Project overview, tools, analysis areas, and concepts used.
-
+  
 ## Key Insights
 
 - The South region performed better than the other regions across most of the major business metrics.
